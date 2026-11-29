@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/11/2026 22:50",
+  "updated_at": "29/11/2026 06:48",
   "coupons": [
     {
       "code": "ELETRO300",
@@ -1893,20 +1893,6 @@
     }
   ],
   "extra_coupons": [
-    {
-      "code": "SUPERPETSHOP",
-      "discount": "40%",
-      "min_purchase": "99",
-      "max_discount": "50",
-      "start_date": "27/11/2026",
-      "end_date": "28/11/2026",
-      "category": "Pet Shop",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_pet-cpg-melhores-ofertas-query",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "AUTOMELI45",
       "discount": "R$45,00",
