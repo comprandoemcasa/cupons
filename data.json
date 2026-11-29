@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/11/2026 17:43",
+  "updated_at": "28/11/2026 22:50",
   "coupons": [
     {
       "code": "ELETRO300",
@@ -2213,6 +2213,20 @@
       "open_sitewide": false,
       "coupon_type": "extra",
       "has_code": false,
+      "note": ""
+    },
+    {
+      "code": "PLANETA15",
+      "discount": "15%",
+      "min_purchase": "49",
+      "max_discount": "60",
+      "start_date": "26/11/2026",
+      "end_date": "30/11/2026",
+      "category": "T&B",
+      "product_list_url": "",
+      "open_sitewide": false,
+      "coupon_type": "extra",
+      "has_code": true,
       "note": ""
     },
     {
