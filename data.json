@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/11/2026 22:03",
+  "updated_at": "30/11/2026 07:59",
   "coupons": [
     {
       "code": "ELETRO300",
@@ -1893,20 +1893,6 @@
     }
   ],
   "extra_coupons": [
-    {
-      "code": "AUTOMELI45",
-      "discount": "R$45,00",
-      "min_purchase": "130",
-      "max_discount": "45",
-      "start_date": "27/11/2026",
-      "end_date": "29/11/2026",
-      "category": "Acessórios para Veículos",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_mlbvpaafiliadoscomissaoextra",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": "Cupom de R$45 OFF em compras acima de R$130"
-    },
     {
       "code": "MOVEIS150",
       "discount": "R$150,00",
