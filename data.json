@@ -1,6 +1,34 @@
 {
-  "updated_at": "05/12/2026 07:08",
+  "updated_at": "05/12/2026 16:03",
   "coupons": [
+    {
+      "code": "LARCONECTADO",
+      "discount": "8,00%",
+      "min_purchase": "199",
+      "max_discount": "100",
+      "start_date": "05/12/2026",
+      "end_date": "05/12/2026",
+      "category": "Tech e Home Electronics",
+      "product_list_url": "",
+      "open_sitewide": false,
+      "coupon_type": "principal",
+      "has_code": true,
+      "note": ""
+    },
+    {
+      "code": "OFERTAMELI",
+      "discount": "8,00%",
+      "min_purchase": "199",
+      "max_discount": "100",
+      "start_date": "05/12/2026",
+      "end_date": "05/12/2026",
+      "category": "Technology",
+      "product_list_url": "",
+      "open_sitewide": false,
+      "coupon_type": "principal",
+      "has_code": true,
+      "note": ""
+    },
     {
       "code": "MUNDOINFANTIL",
       "discount": "12,0%",
