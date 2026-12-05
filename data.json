@@ -1,20 +1,6 @@
 {
-  "updated_at": "04/12/2026 15:40",
+  "updated_at": "04/12/2026 22:30",
   "coupons": [
-    {
-      "code": "PROMOTECHCASA",
-      "discount": "10,00%",
-      "min_purchase": "199",
-      "max_discount": "150",
-      "start_date": "04/12/2026",
-      "end_date": "04/12/2026",
-      "category": "Tech e Home Electronics",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "MUNDOINFANTIL",
       "discount": "12,0%",
@@ -1752,20 +1738,6 @@
       "coupon_type": "extra",
       "has_code": true,
       "note": ""
-    },
-    {
-      "code": "DESCONTO AUTOMÁTICO",
-      "discount": "10%",
-      "min_purchase": "100",
-      "max_discount": "40",
-      "start_date": "03/12/2026",
-      "end_date": "13/12/2026",
-      "category": "Beleza",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_lattafa\nhttps://lista.mercadolivre.com.br/_Container_mawwal\nhttps://lista.mercadolivre.com.br/_Container_al-wataniah\nhttps://lista.mercadolivre.com.br/_Container_semana-arabe-armaf-dez\nhttps://lista.mercadolivre.com.br/_Container_assala\nhttps://lista.mercadolivre.com.br/_Container_kaidox-semana-arabe",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": false,
-      "note": "Cupom de 10% Off nas compras acima de R$100,00 em marcas árabes selecionadas."
     },
     {
       "code": "NATAL15MERCADO",
