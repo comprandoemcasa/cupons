@@ -1,62 +1,6 @@
 {
-  "updated_at": "05/12/2026 22:27",
+  "updated_at": "06/12/2026 06:51",
   "coupons": [
-    {
-      "code": "LARCONECTADO",
-      "discount": "8,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "05/12/2026",
-      "end_date": "05/12/2026",
-      "category": "Tech e Home Electronics",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
-    {
-      "code": "OFERTAMELI",
-      "discount": "8,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "05/12/2026",
-      "end_date": "05/12/2026",
-      "category": "Technology",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
-    {
-      "code": "MUNDOINFANTIL",
-      "discount": "12,0%",
-      "min_purchase": "129",
-      "max_discount": "50",
-      "start_date": "01/12/2026",
-      "end_date": "06/12/2026",
-      "category": "Toys & Babys",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_toys-e-babys",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
-    {
-      "code": "CUIDADOESSENCIAL",
-      "discount": "10,00%",
-      "min_purchase": "129",
-      "max_discount": "50",
-      "start_date": "01/12/2026",
-      "end_date": "06/12/2026",
-      "category": "Health",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "MAISCUPONS25",
       "discount": "25,00%",
