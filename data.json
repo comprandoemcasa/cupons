@@ -1,20 +1,6 @@
 {
-  "updated_at": "07/12/2026 20:33",
+  "updated_at": "08/12/2026 06:43",
   "coupons": [
-    {
-      "code": "PROMOMELI",
-      "discount": "8,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "07/12/2026",
-      "end_date": "07/12/2026",
-      "category": "Technology",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "HORADABRINCADEIRA",
       "discount": "12,00%",
