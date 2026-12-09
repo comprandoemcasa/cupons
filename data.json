@@ -1,20 +1,6 @@
 {
-  "updated_at": "08/12/2026 18:43",
+  "updated_at": "09/12/2026 03:23",
   "coupons": [
-    {
-      "code": "OFERTAS",
-      "discount": "8,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "08/12/2026",
-      "end_date": "08/12/2026",
-      "category": "Technology",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "HORADABRINCADEIRA",
       "discount": "12,00%",
@@ -51,20 +37,6 @@
       "start_date": "07/12/2026",
       "end_date": "11/12/2026",
       "category": "Furnishing & Houseware",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
-    {
-      "code": "GARAGEMPRO",
-      "discount": "8,00%",
-      "min_purchase": "199",
-      "max_discount": "20",
-      "start_date": "07/12/2026",
-      "end_date": "11/12/2026",
-      "category": "Vehicle Parts & Accessories",
       "product_list_url": "",
       "open_sitewide": false,
       "coupon_type": "principal",
@@ -1782,20 +1754,6 @@
   ],
   "extra_coupons": [
     {
-      "code": "SUPER15NATAL",
-      "discount": "15%",
-      "min_purchase": "199",
-      "max_discount": "40",
-      "start_date": "04/12/2026",
-      "end_date": "08/12/2026",
-      "category": "CPG (Bens de Consumo)",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_cpg-natal-ganhos-extras",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": ""
-    },
-    {
       "code": "DARROW15",
       "discount": "15%",
       "min_purchase": "1",
@@ -1877,6 +1835,20 @@
       "open_sitewide": false,
       "coupon_type": "extra",
       "has_code": true,
+      "note": ""
+    },
+    {
+      "code": "DESCONTO AUTOMÁTICO",
+      "discount": "12%",
+      "min_purchase": "64",
+      "max_discount": "25",
+      "start_date": "08/12/2026",
+      "end_date": "24/12/2026",
+      "category": "Brinquedos & Bebês",
+      "product_list_url": "https://lista.mercadolivre.com.br/_Container_novabrink-1p?forceContainer=true",
+      "open_sitewide": false,
+      "coupon_type": "extra",
+      "has_code": false,
       "note": ""
     },
     {
