@@ -7,25 +7,17 @@ const URL_EXTRAS =
   "https://afiliadosmercadolivre.github.io/cupons-afiliadosmercadolivre/cupons-extras.html";
 const URL_RESGATE =
   "https://mercadolivre.com.br/sec/31qRqvp";
-const DATA_CUPONS_MANUAIS = "02/12/2026";
+const DATA_CUPONS_MANUAIS = "14/12/2026";
 const USAR_FONTES_OFICIAIS = true;
 const CUPONS_MANUAIS_HOJE = [
-  {"code":"UPGRADEHOME","discount":"8%","min_purchase":"199","max_discount":"100","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"CASAELUZ","discount":"10%","min_purchase":"199","max_discount":"150","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"LOGITECHG20","discount":"20%","min_purchase":"200","max_discount":"300","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"POUPAMAIS","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"VEMDECUPOM","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"SEUCUPOM","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"MUITOBARATO","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"ESPECIALDESCONTOS","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"MAISDESCONTO","discount":"30%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"BATEUDESCONTO","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"31/05/2027","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"MELISUPERCLUB","discount":"20%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"21/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"LEVEAGORA22","discount":"22%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"18/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"MAISOFERTAS25","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"18/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"OFERTAJA25","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"18/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"ECONOMIZEI30","discount":"30%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"18/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
-  {"code":"MELIVIP25","discount":"25%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"02/12/2026","end_date":"17/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""}
+  {"code":"0HMELI","discount":"10%","min_purchase":"99","max_discount":"30","category":"Casa e Construção","open_sitewide":false,"start_date":"14/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
+  {"code":"MELIRO","discount":"R$40","min_purchase":"399","max_discount":"40","category":"Selecionados","open_sitewide":false,"start_date":"14/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":"Só em produtos selecionados."},
+  {"code":"VALEHOJEMELI","discount":"8%","min_purchase":"199","max_discount":"100","category":"Selecionados","open_sitewide":false,"start_date":"14/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
+  {"code":"CORREAQUI","discount":"8%","min_purchase":"199","max_discount":"100","category":"Selecionados","open_sitewide":false,"start_date":"14/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
+  {"code":"4EMELI","discount":"R$40","min_purchase":"199","max_discount":"40","category":"Selecionados","open_sitewide":false,"start_date":"14/12/2026","end_date":"","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
+  {"code":"MELIOFF18","discount":"18%","min_purchase":"","max_discount":"500","category":"Selecionados","open_sitewide":false,"start_date":"14/12/2026","end_date":"19/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
+  {"code":"OFERTINHASML","discount":"8%","min_purchase":"199","max_discount":"20","category":"Acessórios para Veículos","open_sitewide":false,"start_date":"14/12/2026","end_date":"18/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""},
+  {"code":"PROMOPRACASAHJ","discount":"8%","min_purchase":"159","max_discount":"20","category":"Casa e Decoração","open_sitewide":false,"start_date":"14/12/2026","end_date":"18/12/2026","product_list_url":URL_RESGATE,"coupon_type":"principal","has_code":true,"note":""}
 ];
 
 async function lerConstante(page, url, nome) {
