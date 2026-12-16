@@ -1,28 +1,14 @@
 {
-  "updated_at": "15/12/2026 03:04",
+  "updated_at": "15/12/2026 23:47",
   "coupons": [
     {
-      "code": "CORREAQUI",
-      "discount": "8,00%",
+      "code": "VEMAGORA",
+      "discount": "R$ 0,08",
       "min_purchase": "199",
       "max_discount": "100",
-      "start_date": "14/12/2026",
-      "end_date": "14/12/2026",
+      "start_date": "15/12/2026",
+      "end_date": "15/12/2026",
       "category": "Tech e Home Electronics",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
-    {
-      "code": "VALEHOJEMELI",
-      "discount": "8,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "14/12/2026",
-      "end_date": "14/12/2026",
-      "category": "Technology",
       "product_list_url": "",
       "open_sitewide": false,
       "coupon_type": "principal",
