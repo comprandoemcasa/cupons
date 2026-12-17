@@ -1,5 +1,5 @@
 {
-  "updated_at": "16/12/2026 23:59",
+  "updated_at": "17/12/2026 06:32",
   "coupons": [
     {
       "code": "OFERTAJA30",
@@ -2775,20 +2775,6 @@
     }
   ],
   "extra_coupons": [
-    {
-      "code": "DESCONTO AUTOMÁTICO",
-      "discount": "20%",
-      "min_purchase": "1",
-      "max_discount": "30",
-      "start_date": "16/12/2026",
-      "end_date": "16/12/2026",
-      "category": "Entretenimento",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_livelivros1p",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": false,
-      "note": "Cupom de 20% OFF sem mínimo de compra"
-    },
     {
       "code": "NATAL15MERCADO",
       "discount": "15%",
