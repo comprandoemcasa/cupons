@@ -1,20 +1,6 @@
 {
-  "updated_at": "16/12/2026 19:04",
+  "updated_at": "16/12/2026 23:59",
   "coupons": [
-    {
-      "code": "MELIMAISTECH",
-      "discount": "10,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "16/12/2026",
-      "end_date": "16/12/2026",
-      "category": "Meli+",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "OFERTAJA30",
       "discount": "30,00%",
@@ -3096,6 +3082,34 @@
       "coupon_type": "extra",
       "has_code": true,
       "note": "Cupom de 15% OFF nas compras acima de R$79"
+    },
+    {
+      "code": "HITNOMELI",
+      "discount": "15%",
+      "min_purchase": "199",
+      "max_discount": "50",
+      "start_date": "16/12/2026",
+      "end_date": "31/12/2026",
+      "category": "Brinquedos & Bebês",
+      "product_list_url": "https://lista.mercadolivre.com.br/_Container_tcg",
+      "open_sitewide": false,
+      "coupon_type": "extra",
+      "has_code": true,
+      "note": "Pokémon com 15%OFF acima de 199 reais"
+    },
+    {
+      "code": "BLOCOSML",
+      "discount": "15%",
+      "min_purchase": "79",
+      "max_discount": "30",
+      "start_date": "16/12/2026",
+      "end_date": "31/12/2026",
+      "category": "Brinquedos & Bebês",
+      "product_list_url": "https://lista.mercadolivre.com.br/_Container_lego-natal",
+      "open_sitewide": false,
+      "coupon_type": "extra",
+      "has_code": true,
+      "note": "Lego com 15%OFF, acima de 79 reais"
     },
     {
       "code": "FUNKO12",
