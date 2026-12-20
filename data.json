@@ -1,20 +1,6 @@
 {
-  "updated_at": "19/12/2026 21:26",
+  "updated_at": "20/12/2026 02:52",
   "coupons": [
-    {
-      "code": "MELIGARANTEHOJE",
-      "discount": "10,00%",
-      "min_purchase": "199",
-      "max_discount": "100",
-      "start_date": "19/12/2026",
-      "end_date": "19/12/2026",
-      "category": "Meli+",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "principal",
-      "has_code": true,
-      "note": ""
-    },
     {
       "code": "MOMENTOPROMO",
       "discount": "30,00%",
