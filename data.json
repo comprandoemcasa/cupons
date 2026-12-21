@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 13:36",
+  "updated_at": "21/12/2026 20:26",
   "coupons": [
     {
       "code": "MOMENTOPROMO",
@@ -310,6 +310,34 @@
       "coupon_type": "extra",
       "has_code": true,
       "note": "Cupom de 15% OFF nas compras acima de R$100"
+    },
+    {
+      "code": "BEAUTY20",
+      "discount": "20%",
+      "min_purchase": "1",
+      "max_discount": "145",
+      "start_date": "22/12/2026",
+      "end_date": "29/12/2026",
+      "category": "Beleza",
+      "product_list_url": "https://lista.mercadolivre.com.br/_Container_pierret-1p",
+      "open_sitewide": false,
+      "coupon_type": "extra",
+      "has_code": true,
+      "note": "Cupom de 20% OFF nas compras acima de R$1"
+    },
+    {
+      "code": "VERAO15MERCADO",
+      "discount": "15%",
+      "min_purchase": "99",
+      "max_discount": "40",
+      "start_date": "21/12/2026",
+      "end_date": "30/12/2026",
+      "category": "CPG (Bens de Consumo)",
+      "product_list_url": "",
+      "open_sitewide": false,
+      "coupon_type": "extra",
+      "has_code": true,
+      "note": ""
     },
     {
       "code": "MOVEIS100",
