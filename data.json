@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 20:26",
+  "updated_at": "22/12/2026 02:27",
   "coupons": [
     {
       "code": "MOMENTOPROMO",
@@ -284,20 +284,6 @@
       "note": "Itens optineados em SADs (todos os itens estão com desconto)"
     },
     {
-      "code": "DESCONTO AUTOMÁTICO",
-      "discount": "",
-      "min_purchase": "",
-      "max_discount": "",
-      "start_date": "02/12/2026",
-      "end_date": "25/12/2026",
-      "category": "Beleza",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": false,
-      "note": ""
-    },
-    {
       "code": "15ELUX",
       "discount": "15%",
       "min_purchase": "100",
@@ -333,11 +319,11 @@
       "start_date": "21/12/2026",
       "end_date": "30/12/2026",
       "category": "CPG (Bens de Consumo)",
-      "product_list_url": "",
+      "product_list_url": "https://lista.mercadolivre.com.br/_Container_cpg-afiliados-home-e-personal-care-cupom",
       "open_sitewide": false,
       "coupon_type": "extra",
       "has_code": true,
-      "note": ""
+      "note": "Cupom de 15% OFF nas compras acima de R$99"
     },
     {
       "code": "MOVEIS100",
