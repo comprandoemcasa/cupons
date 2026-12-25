@@ -1,5 +1,5 @@
 {
-  "updated_at": "24/12/2026 23:08",
+  "updated_at": "25/12/2026 06:51",
   "coupons": [
     {
       "code": "MOMENTOPROMO",
@@ -213,20 +213,6 @@
     }
   ],
   "extra_coupons": [
-    {
-      "code": "DESCONTO AUTOMÁTICO",
-      "discount": "12%",
-      "min_purchase": "64",
-      "max_discount": "25",
-      "start_date": "08/12/2026",
-      "end_date": "24/12/2026",
-      "category": "Brinquedos & Bebês",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_novabrink-1p?forceContainer=true",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": false,
-      "note": ""
-    },
     {
       "code": "KITSDEPRESENTE",
       "discount": "15%",
