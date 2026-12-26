@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12/2026 23:44",
+  "updated_at": "26/12/2026 06:24",
   "coupons": [
     {
       "code": "MOMENTOPROMO",
@@ -213,76 +213,6 @@
     }
   ],
   "extra_coupons": [
-    {
-      "code": "KITSDEPRESENTE",
-      "discount": "15%",
-      "min_purchase": "129",
-      "max_discount": "35",
-      "start_date": "14/12/2026",
-      "end_date": "25/12/2026",
-      "category": "Beleza",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_kits-presentes-beauty",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": "Cupom de 15% OFF nas compras acima de R$129"
-    },
-    {
-      "code": "ESPORTE1212",
-      "discount": "8%",
-      "min_purchase": "149",
-      "max_discount": "100",
-      "start_date": "18/12/2026",
-      "end_date": "25/12/2026",
-      "category": "Esportes",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_team-sports-psj",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": "Itens optineados em SADs (todos os itens estão com desconto)"
-    },
-    {
-      "code": "ESPORTE1212",
-      "discount": "5%",
-      "min_purchase": "299",
-      "max_discount": "50",
-      "start_date": "11/12/2026",
-      "end_date": "25/12/2026",
-      "category": "Esportes",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_cupom-afiliados-team-sports",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": "Itens optineados em SADs (todos os itens estão com desconto)"
-    },
-    {
-      "code": "ESPORTE1212",
-      "discount": "5%",
-      "min_purchase": "299",
-      "max_discount": "50",
-      "start_date": "11/12/2026",
-      "end_date": "25/12/2026",
-      "category": "Esportes",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_cupom-afiliados-team-sports",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": "Itens optineados em SADs (todos os itens estão com desconto)"
-    },
-    {
-      "code": "DESCONTO AUTOMÁTICO",
-      "discount": "",
-      "min_purchase": "",
-      "max_discount": "",
-      "start_date": "02/12/2026",
-      "end_date": "25/12/2026",
-      "category": "Beleza",
-      "product_list_url": "",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": false,
-      "note": ""
-    },
     {
       "code": "15ELUX",
       "discount": "15%",
