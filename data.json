@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 21:18",
+  "updated_at": "31/12/2026 04:39",
   "coupons": [
     {
       "code": "CHEGUEIML30",
@@ -3405,20 +3405,6 @@
     }
   ],
   "extra_coupons": [
-    {
-      "code": "VERAO15MERCADO",
-      "discount": "15%",
-      "min_purchase": "99",
-      "max_discount": "40",
-      "start_date": "21/12/2026",
-      "end_date": "30/12/2026",
-      "category": "CPG (Bens de Consumo)",
-      "product_list_url": "https://lista.mercadolivre.com.br/_Container_cpg-afiliados-home-e-personal-care-cupom",
-      "open_sitewide": false,
-      "coupon_type": "extra",
-      "has_code": true,
-      "note": "Cupom de 15% OFF nas compras acima de R$99"
-    },
     {
       "code": "MOVEIS100",
       "discount": "R$100",
